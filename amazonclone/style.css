@@ -1,0 +1,304 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#nav1{
+    width: 100%;
+    height: 50px;
+    background-color:#0f1111;
+    display: flex;
+    justify-content: space-between;
+    color: aliceblue;
+    line-height: 15px;
+    padding-top: 10px;
+    position: sticky;
+    top: 0%;
+}
+#n1{
+    width: 124px;
+    height: 35px;
+    background-image: url(amaz.png);
+    /* background-image: url(f13.jpg);
+    background-image: url(background\ flipkart.jpg);
+    background-image: url(f12.jpg); */
+    background-size:contain;
+}
+#n2{
+    width: 185px;
+    height: 45px;
+}
+#n3{
+    width: 55px;
+    height: 30px;
+    align-content: end;
+}
+#n4{
+    width: 131px;
+    height: 45px;
+}
+#n5{
+    width: 77px;
+    height: 45px;
+}
+#n6{
+    width: 59px;
+    height: 45px;
+    align-content: center;
+}
+#search{
+    height: 45px;
+    width: 334px;
+    align-content: center;
+    display: flex;
+}
+#magni{
+    width: 40px;
+    height: 40px;
+    align-content: center;
+   
+}
+#search:hover{
+    border: 1px solid white;
+}
+p{font-size: smaller;}
+p:hover{font-size: 12px;
+    color:#19167b;
+}
+#n1:hover{border: 1px solid white;}
+#n2:hover{border: 1px solid white;}
+#n3:hover{border: 1px solid white;}
+#n4:hover{border: 1px solid white;}
+#n5:hover{border: 1px solid white;}
+#n6:hover{border: 1px solid white;}
+
+/* second navigation bar */
+
+#nav2{
+    width: 100%;
+    height: 40px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+
+}
+#tools{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    
+}
+.ahover:hover{
+    border: 1.5px solid white;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline 1px solid white;
+    /* border-bottom: 2px solid white; */
+}
+a{
+    padding-left: 20px;
+     align-content: center;
+     text-decoration: none;
+     color: white;
+}
+#tools2{
+    height: 25px;
+    display: flex;
+}
+#igate{height: 40px;
+width: 30px;
+background-image: url(gate1.jpg);
+background-size: cover;
+}
+
+
+/* body start */
+
+.mainb{
+    width: 100%;
+    height: 650px;
+    background-image: url(background\ flipkart.jpg);
+    background-size:contain;
+    display: flex;
+    align-items:end;
+    justify-content: space-between;
+    overflow-x: scroll;
+    scroll-snap-type: x;
+}
+.mainba{
+    width: 275px;
+    height: 400px;
+    background-color: aliceblue;
+    padding-left: 20px;
+}
+.mainb2{
+    width: 100%;
+    height: 100%;
+    background-color: whitesmoke;
+    margin-top: -150px;
+
+}
+#mainb2a{height: 160px;
+
+}
+.mainb2b{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+
+}
+#mb1{
+    width: 270px;
+    height: 300px;
+    background-color: aliceblue;
+    padding-left: 25px;
+  
+}
+#mb2{
+    width: 270px;
+    height: 300px;
+    background-color: aliceblue;
+    padding-left: 25px;
+}
+#mb3{
+    width: 270px;
+    height: 300px;
+    background-color: aliceblue;
+    padding-left: 25px;
+}
+#mb4{
+    width: 270px;
+    height: 300px;
+    background-color: aliceblue;
+    padding-left: 25px;
+}
+
+
+#sign{
+    width: 280px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: yellow;
+    text-align: center;
+    margin-top: 30px;
+
+}
+#mainbaa{
+    display:flex;
+    /* align-content:center; */
+   
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+#a1{
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+   
+}
+#a2{
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+ 
+}
+#a3{
+    margin-top: 40px;
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+   
+}
+#a4{width: 100px;height: 20px;
+align-content: end;
+margin-top: 170px;
+}
+#mainba1{
+    display:flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.homeacce{
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+}
+#home1{
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+}
+#home2{
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+}
+#home3{
+    margin-top: 40px;
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+}
+#home4{
+    margin-top: 40px;
+    width: 120px;
+    height: 100px;
+    border: 1px solid black;
+}
+#home5{
+    margin-top: 40px;
+    width: 120px;
+    height: 20px;
+    }
+#gff{
+    margin-top: 40px;
+    width: 250px;
+    height: 250px;
+}
+footer{
+    width: 100%;
+    height: 100%px;
+    background-color:#08022e;
+}
+#f1{
+    width: 100%;
+    height: 30px;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+    
+}
+#f1:hover{background-color: #1a0269;}
+#f2{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.f2a{
+    height: 400px;
+    width: 300px;
+    color: white;
+}
+#f3{
+    width: 100%;
+    height: 100px;
+}
+
+#f4{
+    height:300px;
+    background-color: #120f27ed;
+    font-size: smaller;
+}
+.f4a{
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.f4b{
+    text-align: center;
+    color: white;
+    align-content: center;
+}
